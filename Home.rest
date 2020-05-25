@@ -6,4 +6,8 @@ Pel is currently in active development.  I am evolving it as I learn new Emacs a
 
 Let me know if you find Pel useful and would like to see support for other packages.
 
+All comments and constructive criticisms are welcome.  And don't hesitate to highlight better Elisp construcst than what you'll find in the code!
+
+Thanks!  
+
 
