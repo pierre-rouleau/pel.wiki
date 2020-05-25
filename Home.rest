@@ -1,0 +1,9 @@
+=============
+The Pel Wiki!
+=============
+
+Pel is currently in active development.  I am evolving it as I learn new Emacs and Emacs Lisp features and discover new Emacs packages.  The documentation will evolve too as I find ways to condense it and add new content.
+
+Let me know if you find Pel useful and would like to see support for other packages.
+
+
